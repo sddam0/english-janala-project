@@ -75,13 +75,15 @@
         <div class="content flex-1 text-center md:text-left">
             <h2 class="text-4xl font-bold mb-8"><span class="text-sky-500">English</span> is Easy!!</h2>
             <p class="bangla-font">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ</p>
-         <fieldset class="fieldset">
+         <form>
+          <fieldset class="fieldset">
           <label class="label">Email</label>
           <input type="email" class="input" placeholder="Email" />
           <label class="label">Password</label>
           <input type="password" class="input" placeholder="Password" />
         </fieldset> <br>
             <button class="btn btn-primary">Get Started</button>
+         </form>
         </div>
 
         <!-- image  -->
@@ -90,5 +92,28 @@
          </div>
 
     </section>
+<!-- level section -->
+ <section>
+   <h2 class="text-4xl font-bold mb-8 text-center"><span class="text-sky-500">Let's</span> Learn Vocabularies</h2>
+
+   <div id="level-container" class="flex gap-5 flex-wrap justify-center">
+    <!-- use this contain for index.js and create element using DOM and json  -->
+</div>
+ </section>
+
+ <!-- Word card -->
+  <section id="word-container" class="bg-gray-100  p-10 w-11/12 mx-auto my-10 grid grid-cols-3 gap-5 ">
+    <!-- dynamic system implement using json file -->
+
+    <!-- for defult system -->
+     <div class="text-center bg-sky-100 col-span-full rounded-xl py-10 space-y-6 font-bangla">
+      <p class="text-xl font-medium text-gray-400">আপনি এখনো কোনো Lesson Select করেননি</p>
+      <h2 class="font-bold text-4xl">একটি Lesson Select করুন</h2>
+
+     </div>
+  </section>
+
+
+ <script src="./scripts/index.js"></script>
 </body>
 </html>
